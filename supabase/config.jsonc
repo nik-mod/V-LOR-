@@ -1,0 +1,18 @@
+{
+  "$schema": "https://supabase.com/schemas/config/v1.json",
+  "project_id": "velor",
+  "api": { "enabled": true, "schemas": ["public"], "auto_expose_new_tables": false },
+  "db": { "major_version": 17, "seed": { "enabled": true, "sql_paths": ["./seed.sql"] } },
+  "auth": {
+    "enabled": true,
+    "site_url": "http://127.0.0.1:4174",
+    "additional_redirect_urls": ["http://127.0.0.1:4174/**", "http://127.0.0.1:5173/**", "http://localhost:5173/**"],
+    "minimum_password_length": 10,
+    "email": { "enable_signup": true, "enable_confirmations": true, "secure_password_change": true }
+  },
+  "functions": {
+    "correspondence": { "verify_jwt": false },
+    "resend-events": { "verify_jwt": false },
+    "campaign-test": { "verify_jwt": false }
+  }
+}

@@ -1,0 +1,199 @@
+.customer-sheet {
+  display: grid;
+  min-height: 58vh;
+  grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr);
+  gap: clamp(36px, 8vw, 125px);
+  padding: clamp(56px, 9vw, 136px) clamp(24px, 7vw, 112px);
+  background: #f4f0e9;
+  color: #2b120f;
+}
+
+.customer-intro {
+  border-block-start: 1px solid #774b43;
+  padding-block-start: 20px;
+}
+
+.customer-kicker {
+  margin: 0 0 22px;
+  font: 700 11px/1.4 "Manrope Variable", sans-serif;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+}
+
+.customer-intro h1 {
+  margin: 0;
+  max-width: 9ch;
+  font: 400 clamp(63px, 10vw, 140px)/0.84 "Instrument Serif", Georgia, serif;
+  letter-spacing: -0.035em;
+}
+
+.customer-body {
+  align-self: center;
+  max-width: 38rem;
+  line-height: 1.65;
+}
+
+.customer-body p {
+  margin: 0 0 1rem;
+}
+
+.customer-body p a,
+.customer-account-links a,
+.customer-inline,
+.form-caption a {
+  text-underline-offset: .18em;
+  text-decoration: underline;
+}
+
+.customer-form {
+  display: grid;
+  gap: 1.1rem;
+  margin: 1.6rem 0 0;
+  color: inherit;
+}
+
+.customer-form label {
+  display: grid;
+  gap: .38rem;
+  font-size: .84rem;
+  font-weight: 650;
+}
+
+.customer-form :is(input:not([type="checkbox"]), select, textarea) {
+  box-sizing: border-box;
+  width: 100%;
+  min-height: 46px;
+  padding: 10px 12px;
+  border: 1px solid currentColor;
+  border-radius: 0;
+  background: transparent;
+  color: inherit;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 1.45;
+}
+
+.customer-form select option {
+  background: #f4f0e9;
+  color: #2b120f;
+}
+
+.customer-form textarea {
+  resize: vertical;
+}
+
+.customer-form .consent-label {
+  display: flex;
+  gap: .7rem;
+  align-items: center;
+  min-height: 32px;
+  font-weight: 500;
+}
+
+.consent-label input {
+  accent-color: #a60818;
+  width: 19px;
+  height: 19px;
+  flex-shrink: 0;
+}
+
+.customer-submit,
+.customer-link {
+  display: inline-flex;
+  width: fit-content;
+  min-height: 44px;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.1rem;
+  color: #fdf8f1;
+  background: #250b08;
+  border: 1px solid currentColor;
+  padding: .65rem 1rem;
+  cursor: pointer;
+  font-size: .83rem;
+}
+
+.customer-submit:hover,
+.customer-link:hover {
+  color: #240b08;
+  background: #fdf8f1;
+  border-color: #240b08;
+}
+
+.customer-submit:disabled {
+  opacity: .64;
+  cursor: wait;
+}
+
+.customer-account-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px 20px;
+  margin: 1.25rem 0 0;
+}
+
+.customer-account-links a {
+  display: inline-flex;
+  min-height: 32px;
+  align-items: center;
+}
+
+.field-error,
+.form-feedback[role="alert"] {
+  color: #960a17;
+  font-weight: 700;
+}
+
+.form-feedback {
+  max-width: 34rem;
+}
+
+.form-caption {
+  font-size: .84rem;
+}
+
+.newsletter-form .field-error,
+.newsletter-form .form-feedback[role="alert"] {
+  color: inherit;
+}
+
+.newsletter-form .customer-submit {
+  background: #f9f1e7;
+  color: #300805;
+}
+
+.newsletter-form .customer-submit:hover {
+  background: #300805;
+  color: #f9f1e7;
+  border-color: #f9f1e7;
+}
+
+.policy-copy,
+.order-record {
+  margin-block: 0 1.4rem;
+  padding-block: 1rem 0;
+  border-top: 1px solid #774b4370;
+}
+
+.policy-copy h2,
+.order-record h2 {
+  font: 400 clamp(31px, 4vw, 44px)/1 "Instrument Serif", Georgia, serif;
+  margin: 0 0 .6rem;
+}
+
+.order-record ul {
+  padding-inline-start: 1.2rem;
+}
+
+.route-loading {
+  padding: clamp(60px, 14vh, 140px) clamp(24px, 7vw, 112px);
+  min-height: 45vh;
+  background: #f4f0e9;
+  color: #2b120f;
+}
+
+@media (max-width: 690px) {
+  .customer-sheet {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
